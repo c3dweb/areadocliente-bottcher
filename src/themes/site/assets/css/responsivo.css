@@ -1,0 +1,249 @@
+/* Artfully masterminded by ZURB  */
+
+/* -------------------------------------------------- 
+   Table of Contents
+-----------------------------------------------------
+:: Shared Styles
+:: Page Name 1
+:: Page Name 2
+*/
+
+@media only screen and (max-width: 1920px){
+    
+}
+
+@media only screen and (max-width: 1600px){
+    
+}
+
+@media only screen and (max-width: 1366px){
+    
+}
+
+@media only screen and (max-width: 1199px){
+    .textohover {
+        height: 219px;
+        padding: 30px 40px;
+    }
+
+    .textohover .lh27{
+        line-height: 25px;
+    }
+
+    .textohover h4.mb30 {
+        margin-bottom: 8px !important;
+    }
+}
+
+@media only screen and (max-width: 1110px){
+    
+}
+
+@media only screen and (max-width: 989px){
+    
+}
+
+@media screen and (-webkit-min-device-pixel-ratio:0) { select, textarea, input { font-size: 16px; } } 
+
+@media only screen and (max-width: 767px){
+	body{
+        text-align: center;
+    }
+	.text-mob{
+		margin-top: 320px;
+	}
+	.w100-mobile{
+		width: 100%;
+	}
+	
+	h1.fwhite.fbold.fmuli.page-title {
+		text-align: left;
+	}
+
+    .textohover {
+        height: auto;
+        padding: 40px 40px;
+        position: relative;
+        display: block;
+        padding-bottom: 39px !important;
+    }
+
+    .topo-nav.f-nav{
+        display: none;
+    }
+
+    #cta {
+        height: auto;
+    }
+
+    .box-subtopo.subnav1 {
+        display: none;
+    }
+
+    .box-subtopo a {
+        font-weight: 700 !important;
+    }
+	
+	.slicknav_nav a {
+		font-size: 17px;
+	}
+	
+	.slicknav_menu {
+		background: #006ab2 !important;
+	}
+	
+	.slicknav_nav li ul{
+		background: #999;
+	}
+	
+	.f28 {
+		font-size: 20px;
+	}
+	
+	.slicknav_menu {
+		padding: 0 !important;
+	}
+
+    .box-subtopo {
+        float: none;
+        margin-left: 0;
+    }
+
+    div#top-search {
+        display: none;
+    }
+
+    ul.menutopo-desktop {
+        display: none;
+    }
+
+    .box-menurodape {
+        display: none;
+    }
+
+    .icones-topo {
+        float: none;
+        text-align: center;
+    }
+
+    .box-subtopo img {
+        display: none;
+    }
+
+    .box-destaquehome{
+        margin-bottom: 40px;
+    }
+
+    section.destaque2.pt80 {
+        padding-top: 55px !important;
+    }
+
+    .destaque2 {
+        height: auto;
+        background-size: contain !important;
+        background: #f3f2f2 !important;
+        padding-bottom: 40px;
+    }
+
+    div#empresaimgs.pl100.pr100 {
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+        margin-bottom: 30px !important;
+    }
+
+    .visible-phone{
+        display: block;
+    }
+	
+	#empresaimgs{
+		padding: 0;
+	}
+	
+	#empresaimgs .carousel-control-prev {
+		left:0;
+		top: 27%;
+	}
+
+	#empresaimgs .carousel-control-next {
+		right: 0;
+		top: 27%;
+	}
+	
+	#empresaimgs .carousel-control-next, .carousel-control-prev {
+		/*height: 73px;*/
+	}
+	
+	.banner-internas {
+		height: 130px;
+		padding: 29px 0;
+	}
+	
+	p.pl80.pr80.mb30 {
+		padding-left: 15px;
+		padding-right: 15px;
+	}
+	
+	div#empresaimgs .carousel-item.active {
+		width: 100%;
+		height: 230px;
+		background-size: cover !important;
+	}
+
+	div#carouselExampleIndicators .carousel-item {
+		height: 600px;
+	}
+	
+	div#carouselExampleIndicators .btt-banner.mt40 {
+		margin-top: 20px !important;
+	}
+	
+	div#carouselExampleIndicators .carousel-item h2 {
+		font-size: 25px;
+		line-height: 30px;
+	}
+	
+	div#carouselExampleIndicators .carousel-control-prev {
+		/*top: 81px;*/
+	}
+	
+	.pelicula-banner.visible-phone {
+		position: absolute;
+		top: 0;
+		width: 100%;
+		height: 600px;
+		background-color: rgba(0,0,0,0.30);
+		z-index: 0;
+	}
+	
+	button.btn.btn-primary.dropdown-toggle.f16.pt10.pb10.pl20.pr20.fwhite.claro.back-azul.fbold.fmuli {
+		font-size: 14px !important;
+	}
+	
+	div#carouselExampleIndicators h2.pt120.fmuli.fbold.fwhite {
+		padding-top: 54px !important;
+	}
+
+	section.destaques-home.pt50.pb70 {
+		padding-top: 20px !important;
+		padding-bottom: 20px !important;
+	}
+	
+	.slicknav_nav ul {
+		margin: 0 !important;
+	}
+	
+	.span6.text-right.pb30 {
+		text-align: center !important;
+	}
+	
+	div#empresaimgs h3 {
+		font-size: 18px;
+	}
+	
+	.hidden-phone {
+		display: none;
+	}
+}
+
+@media only screen and (max-width: 500px){
+}

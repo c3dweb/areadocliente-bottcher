@@ -1,0 +1,155 @@
+.sidebar-nav {
+	padding: 0;
+}
+
+@media ( max-width : 980px) {
+	/* Enable use of floated navbar text */
+	.navbar-text.pull-right {
+		float: none;
+		padding-left: 5px;
+		padding-right: 5px;
+	}
+}
+
+.navbar .btn-group .btn.btn-logout {
+	background: #1A1A1A;
+	border: 0;
+	box-shadow: none;
+}
+
+h2.subtitulo {
+	font-size: 20px;
+}
+
+.espacamento {
+	padding: 15px;
+}
+
+.text-center {
+	text-align: center !important;
+}
+
+.text-left {
+	text-align: left !important;
+}
+
+.text-right {
+	text-align: right !important;
+}
+
+.margin-bottom-15{
+	margin-bottom: 15px;
+}
+
+.ms-container .search-input {
+	width: 94%;
+	margin-bottom: 5px;
+}
+
+.content-box {
+	border-radius: 3px;
+	padding: 0 10px;
+}
+
+.content-box h3 {
+	font-size: 16px;
+}
+
+.check-select-files {
+	display: inline-block;
+	height: 21px;
+}
+
+.check-select-files label[for="pasta-status"] {
+	padding: 7px 10px;
+}
+
+.box-pastas {
+	text-align: center;
+	display: inline-block;
+	width: 33.0%;
+	margin-bottom: 30px;
+}
+
+.box-pastas a {
+	font-weight: 700;
+}
+
+.box-pastas a:hover {
+	text-decoration: none;
+}
+
+.box-pastas img {
+	width: 95px;
+}
+
+.well.sidebar-nav {
+    background-color: #b5bbbf;
+    border: none;
+    border-radius: 0;
+	font-family: 'Muli', sans-serif !important;
+}
+
+.nav.nav-list > li > a:hover, .nav > li > a:focus {
+    text-decoration: none;
+    background-color: #006ab2;
+}
+
+.nav-list > li > a {
+    padding: 15px;
+    color: #fff;
+    text-shadow: none !important;
+    font-size: 18px;
+}
+
+.nav-header {
+    display: block;
+    padding: 20px 15px;
+    font-size: 19px;
+    font-weight: bold;
+    line-height: 20px;
+    color: #fff;
+    text-shadow: none !important;
+    text-transform: inherit;
+    background: #6c7072;
+}
+
+.nav.nav-list > .active > a, .nav.nav-list > .active > a:hover, .nav.nav-list > .active > a:focus {
+    background-color: #006ab2 !important;
+}
+
+
+
+a#getDownload.btn.open-modal {
+    background: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+	text-align: left;
+}
+
+.nav > li > a:hover, .nav > li > a:focus {
+    background-color: transparent;
+}
+
+.nav-header{
+	position: relative;
+}
+
+.nav-header a{
+	font-size: 12px !important;
+	text-align: right;
+	position: absolute;
+	right: 8px;
+	top: 6px;
+	z-index: 9;
+}
+
+.nav-header a:hover{
+	background: none !important;
+	color: red;
+}
+
+#alter-pass input['type="password"']{
+	height: 34px !important;
+	width: 98% !important;
+}

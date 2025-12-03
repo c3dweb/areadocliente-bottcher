@@ -1,0 +1,112 @@
+.btn-primary {
+    color: #ffffff;
+    text-shadow: 0 -1px 0 rgba(0, 0, 0, 0.25);
+    background-color: #E50F37;
+    *background-color: #A90C0C;
+    background-image: -moz-linear-gradient(top, #D81616, #A90C0C);
+    background-image: -webkit-gradient(linear, 0 0, 0 100%, from(#D81616), to(#A90C0C));
+    background-image: -webkit-linear-gradient(top, #D81616, #A90C0C);
+    background-image: -o-linear-gradient(top, #D81616, #A90C0C);
+    background-image: linear-gradient(to bottom, #D81616, #A90C0C);
+    background-repeat: repeat-x;
+    border-color: #A90C0C #A90C0C #DF1827;
+    border-color: rgba(0, 0, 0, 0.1) rgba(0, 0, 0, 0.1) rgba(0, 0, 0, 0.25);
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#ff0088cc', endColorstr='#ff0044cc', GradientType=0);
+    filter: progid:DXImageTransform.Microsoft.gradient(enabled=false);
+}
+
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active,
+.btn-primary.active,
+.btn-primary.disabled,
+.btn-primary[disabled] {
+    color: #ffffff;
+    background-color: #A90C0C;
+    *background-color: #003bb3;
+}
+
+.btn-primary:active,
+.btn-primary.active {
+    background-color: #003399 \9;
+}
+
+
+.dropdown-menu > li > a:hover,
+.dropdown-menu > li > a:focus,
+.dropdown-submenu:hover > a,
+.dropdown-submenu:focus > a {
+    color: #ffffff;
+    text-decoration: none;
+    background-color: #D81616;
+    background-image: -moz-linear-gradient(top, #D81616, #A90C0C);
+    background-image: -webkit-gradient(linear, 0 0, 0 100%, from(#D81616), to(#A90C0C));
+    background-image: -webkit-linear-gradient(top, #D81616, #A90C0C);
+    background-image: -o-linear-gradient(top, #D81616, #A90C0C);
+    background-image: linear-gradient(to bottom, #D81616, #A90C0C);
+    background-repeat: repeat-x;
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#D81616', endColorstr='#A90C0C', GradientType=0);
+}
+
+h2.subtitulo{
+    color: #D81616;
+}
+
+table.table thead tr{
+    background: rgb(174, 32, 32);
+    color: #fff;
+}
+
+.btn-blue {
+    color: #ffffff;
+    text-shadow: 0 -1px 0 rgba(0, 0, 0, 0.25);
+    background-color: #006dcc;
+    *background-color: #0044cc;
+    background-image: -moz-linear-gradient(top, #0088cc, #0044cc);
+    background-image: -webkit-gradient(linear, 0 0, 0 100%, from(#0088cc), to(#0044cc));
+    background-image: -webkit-linear-gradient(top, #0088cc, #0044cc);
+    background-image: -o-linear-gradient(top, #0088cc, #0044cc);
+    background-image: linear-gradient(to bottom, #0088cc, #0044cc);
+    background-repeat: repeat-x;
+    border-color: #0044cc #0044cc #002a80;
+    border-color: rgba(0, 0, 0, 0.1) rgba(0, 0, 0, 0.1) rgba(0, 0, 0, 0.25);
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#ff0088cc', endColorstr='#ff0044cc', GradientType=0);
+    filter: progid:DXImageTransform.Microsoft.gradient(enabled=false);
+}
+
+.btn-blue:hover,
+.btn-blue:focus,
+.btn-blue:active,
+.btn-blue.active,
+.btn-blue.disabled,
+.btn-blue[disabled] {
+    color: #ffffff;
+    background-color: #0044cc;
+    *background-color: #003bb3;
+}
+
+.btn-blue:active,
+.btn-blue.active {
+    background-color: #003399 \9;
+}
+
+.ms-container .ms-selectable li.ms-hover, .ms-container .ms-selection li.ms-hover{
+    background: #B61212;
+}
+
+.content-box{
+    background: #AE2020;
+    color: #fff;
+}
+
+.nav-list > .active > a, .nav-list > .active > a:hover, .nav-list > .active > a:focus{
+    background-color: #AE2020;
+}
+
+a{
+    color: #AE2020;
+}
+
+a:hover{
+    color: #791111;
+}

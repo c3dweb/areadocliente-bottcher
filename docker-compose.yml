@@ -1,0 +1,43 @@
+version: '2'
+services:
+  php_ged:
+    build: ./docker/5.6-apache
+    container_name: c3d_bottcher_web_ged
+    environment:
+      APACHE_RUN_USER: ponte
+      APACHE_RUN_GROUP: ponte
+    depends_on:
+      - db_ged
+    ports:
+      - '8001:80'
+      - '443:443'
+    links:
+      - db_ged
+    volumes:
+      - './docker/5.6-apache/php.ini:/usr/local/etc/php/conf.d/php.ini'
+      - './src:/var/www/html'
+  db_ged:
+    image: 'mysql:5.7.29'
+    container_name: c3d_bottcher_db_ged
+    command: '--default-authentication-plugin=mysql_native_password  --explicit_defaults_for_timestamp --sql_mode=""'
+    environment:
+      MYSQL_DATABASE: c3d_bottcher_ged
+      MYSQL_USER: c3dweb
+      MYSQL_PASSWORD: '123456'
+      MYSQL_ROOT_PASSWORD: '123456'
+    volumes:
+      - './docker/mysql/ged:/var/lib/mysql'
+    ports:
+      - '3320:3306'
+  myadmin_ged:
+    image: 'phpmyadmin/phpmyadmin:latest'
+    container_name: c3d_bottcher_ged_myadmin
+    links:
+      - db_ged
+    ports:
+      - '8098:80'
+    environment:
+      PMA_HOST: db_ged
+      PMA_USER: c3dweb
+      PMA_PASSWORD: '123456'
+      UPLOAD_LIMIT: 300000000

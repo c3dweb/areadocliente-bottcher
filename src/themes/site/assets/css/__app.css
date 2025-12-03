@@ -1,0 +1,393 @@
+/* INICIO TOPO RODAPE */
+
+body{
+	overflow-x: hidden;
+	color: #565656;
+	font-family: 'Open Sans', sans-serif;
+	font-size: 14px;
+}
+
+.divisao-linha hr{
+	border: 1px solid #006ab2;
+    margin: 22px 0 40px 0px;
+}
+
+.breadcrumbs a{
+	font-size: 12px;
+	color: #565656;
+}
+
+.fpadrao{
+	color: #565656;
+}
+
+.fpadrao p{
+	color: #565656;
+}
+
+.owl-item .back-maquinas {
+    width: 100%;
+    height: 100px;
+    background-size: contain !important;
+}
+
+a.claro:hover {
+    color: #cce6f7;
+    text-decoration: none;
+}
+
+.fmuli{
+	font-family: 'Muli', sans-serif !important;
+}
+
+.fazul{
+	color: #006ab2 !important;
+}
+
+.fazul p{
+	color: #006ab2 !important;
+}
+
+.back-azul{
+	background: #006ab2 !important;
+}
+
+.fverde{
+	color: #a6ce38 !important;
+}
+
+.fverde p{
+	color: #a6ce38 !important;
+}
+
+.back-verde{
+	background: #a6ce38 !important;
+}
+
+.box-subtopo img {
+    float: left;
+    margin-right: 7px;
+}
+
+.box-subtopo{
+	float: left;
+	margin-left: 25px;
+}
+
+.icones-topo{
+	float: right;
+}
+
+.menutopo-mobile{
+	display: none;
+}
+
+ul.menutopo-desktop{
+	float: right;
+	margin-top: 14px;
+}
+
+ul.menutopo-desktop li{
+	margin-left: 20px;
+}
+
+ul.menutopo-desktop li.active a{
+	font-weight: bold;
+}
+
+div#top-search input {
+    height: 45px;
+    background: transparent;
+    border: 1px solid #006ab2;
+    padding-left: 9px;
+    text-transform: uppercase;
+    font-weight: 500;
+    color: #006ab2;
+    width: 290px;
+}
+
+div#top-search ::-webkit-input-placeholder {
+   color: #006ab2;
+}
+
+div#top-search {
+    float: right;
+    margin-left: 35px;
+    margin-top: 14px;
+}
+
+.menu-rodape .box-menurodape:last-child {
+    margin-right: 0;
+}
+
+.box-menurodape {
+    float: left;
+    margin-right: 50px;
+    margin-top: 15px;
+}
+
+footer{
+	background: #dde4e8;
+	padding: 50px 0;
+}
+
+#cta{
+	height: 215px;
+	background-size: cover !important;
+}
+
+.f28{
+	font-size: 28px;
+}
+
+section#cta a {
+	background: #a6ce38;
+	color: #fff;
+	text-decoration: none;
+	font-size: 22px;
+	text-transform: uppercase;
+	font-weight: 600;
+	padding: 9px 35px;
+}
+
+#carouselExampleIndicators .carousel-item{
+	height: 447px;
+	background-size: cover !important;
+}
+
+.carousel-control-next, .carousel-control-prev {
+	width: 7%;
+}
+
+.carousel-item h2 {
+	font-size: 38px;
+	line-height: 42px;
+}
+
+.box-destaquehome {
+	position: relative;
+}
+
+.textohover {
+	background: rgba(0, 106, 178, 0.7);
+	position: absolute;
+	top: 0;
+	width: 100%;
+	padding: 44px 40px;
+	text-align: center;
+	height: 263px;
+	display: none;
+}
+
+.box-destaquehome:hover .textohover{
+	display: block !important;
+}
+
+.destaque2{
+	height: 420px;
+	background-size: contain !important;
+}
+
+.topo-nav.f-nav{
+	z-index: 9999;
+	position: fixed;
+	top: 0;
+	width: 100%;
+	left: 0;
+	background: #fff;
+	transition: 0.6s all;
+	-webkit-box-shadow: 0px 3px 5px 0px rgba(50, 50, 50, 0.75);
+	-moz-box-shadow:    0px 3px 5px 0px rgba(50, 50, 50, 0.75);
+	box-shadow:         0px 3px 5px 0px rgba(50, 50, 50, 0.75);
+}
+.topo-nav .logo img{
+	transition: 0.6s all;
+}
+
+.topo-nav.f-nav .logo img{
+	height: 30px;
+	transition: 0.5s all;
+}
+
+.topo-nav.f-nav .container.pt20.pb20 {
+	padding: 10px 0 !important;
+}
+
+.topo-nav.f-nav ul.menutopo-desktop {
+	margin-top: 3px;
+}
+
+.topo-nav.f-nav div#top-search {
+	margin-top: 3px;
+}
+
+.banner-internas {
+	height: 295px;
+	background-size: cover !important;
+	padding: 125px 0;
+}
+
+input.campos, select.campos {
+	width: 100%;
+	height: 47px;
+	padding-left: 10px;
+	margin-bottom: 20px;
+}
+
+textarea.campos {
+	width: 100%;
+	padding-left: 10px;
+	margin-bottom: 20px;
+}
+
+button.bt-enviacontato{
+	width: 100%;
+	height: 50px;
+	font-size: 18px;
+	color: #fff;
+	background: #006ab2;
+	text-transform: uppercase;
+	font-weight: 600;
+	border: none;
+}
+
+.visible-phone{
+	display: none;
+}
+
+ul.brazil li span.bg{
+	box-sizing: initial !important;
+	-webkit-box-sizing: initial !important;
+}
+
+h2.titulo-estado {
+	color: #006ab2;
+	font-weight: 700;
+	font-family: 'Muli', sans-serif !important;
+	margin-bottom: 20px;
+}
+
+div#resultado-jquery{
+	font-size: 18px;
+}
+
+.box-produto.text-center {
+	border: 1px solid #d4d4d4;
+	padding-left: 15px;
+	padding-right: 15px;
+	padding-bottom: 30px;
+    min-height: 400px;
+}
+
+.back-produtos {
+    width: 100%;
+    height: 145px;
+    background-size: contain !important;
+}
+
+#empresaimgs{
+	padding: 0 190px;
+}
+
+#empresaimgs .carousel-control-next, #empresaimgs .carousel-control-prev {
+    width: 4%;
+    background: #000;
+    height: 93px;
+}
+
+#empresaimgs .carousel-control-prev {
+    left:inherit;
+	top: 38%;
+}
+
+#empresaimgs .carousel-control-next {
+    right: 190px;
+	top: 38%;
+}
+
+#empresaimgs .legenda-slider {
+    background: rgba(0, 0, 0, 0.6);
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: 10px 0;
+}
+
+.sec-ecobotthcer{
+	min-height: 542px;
+	background-size: cover !important;
+}
+
+.info-maisprodutos ul li {
+    padding: 10px 110px 10px 23px;
+}
+
+.dropdown.info-maisprodutos ul li a{
+    color: #3c3c3c;
+}
+
+ul.menuul li.search a{
+	font-size: 24px;
+	top: -24px;
+}
+
+ul.menuul li.search{
+	margin-right: 0;
+	position: relative;
+}
+
+.search-input{
+	position: absolute;
+    right: 6px;
+    top: -26px;
+}
+
+.search-input input:focus{
+	outline: none;
+}
+
+.search-input input{
+	width: 600px;
+	border: none;
+	height: 40px;
+	font-size: 18px;
+    margin-top: 15px;
+    margin-right: 16px;
+}
+
+section#busca h2{
+	margin-top: 45px;
+}
+
+form.form-signin input {
+    height: 42px;
+    padding-left: 10px;
+    margin-bottom: 15px;
+}
+
+form.form-signin input[type="checkbox"]{
+	height: auto;
+}
+
+form.form-signin .btn-primary {
+    color: #fff;
+    background-color: #006ab2;
+    border-color: #006ab2;
+    width: 100%;
+    border-radius: 0px;
+    height: 44px;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+#empresaimgs .carousel-item.active {
+    width: 730px;
+    height: 487px;
+    background-size: cover !important;
+}
+
+.copy.text-center p {
+    font-size: 12px;
+    margin-bottom: 10px;
+    margin-top: 30px;
+}

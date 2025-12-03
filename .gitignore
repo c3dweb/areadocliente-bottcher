@@ -1,0 +1,10 @@
+/src/.idea
+.env
+.idea/
+docker/mysql
+src/app/cache/
+!src/app/cache/.gitkeep
+src/app/logs/
+!src/app/logs/.gitkeep
+src/upload/
+!src/upload/.gitkeep
