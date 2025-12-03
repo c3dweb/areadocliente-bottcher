@@ -161,19 +161,44 @@ class PastasController extends \CI_Controller {
         $status = $this->input->post('status');
         $retorno['erro'] = 0;
 
+        // Validação básica
+        if (empty($nome)) {
+            $retorno['erro'] = 1;
+            $retorno['mensagem'] = 'Nome da pasta é obrigatório';
+            if ($jquery) {
+                header('Content-Type: application/json');
+                echo json_encode($retorno);
+                return;
+            }
+            return $retorno;
+        }
+
         if ($id_pasta) {
+            // Atualizar pasta existente
             $this->db->where('ID', $id_pasta);
             if (!$this->db->update('pastas', array('NOME' => $nome, 'ATIVO' => $status))) {
                 $retorno['erro'] = 1;
+                $retorno['mensagem'] = 'Erro ao atualizar pasta';
             }
         } else {
-
-            if (!$this->db->insert('pastas', array('NOME' => $nome, 'ATIVO' => $status))) {
+            // Criar nova pasta
+            if (!$this->db->insert('pastas', array('NOME' => $nome, 'ATIVO' => $status, 'ORDEM' => 0))) {
                 $retorno['erro'] = 1;
-            }
-
-            if($retorno['erro'] == 0){
-                $this->setPermissoesDefault($this->db->insert_id());
+                $retorno['mensagem'] = 'Erro ao criar pasta';
+            } else {
+                // Tentar definir permissões padrão, mas não falhar se der erro
+                $new_id = $this->db->insert_id();
+                if ($new_id) {
+                    try {
+                        $perm_result = $this->setPermissoesDefault($new_id);
+                        // Se setPermissoesDefault retornar erro, logar mas não falhar o insert
+                        if (isset($perm_result['erro']) && $perm_result['erro'] == 1) {
+                            log_message('error', 'Erro ao definir permissões padrão para pasta ID: ' . $new_id);
+                        }
+                    } catch (Exception $e) {
+                        log_message('error', 'Exceção ao definir permissões padrão: ' . $e->getMessage());
+                    }
+                }
             }
         }
 
@@ -260,32 +285,46 @@ class PastasController extends \CI_Controller {
 
     private function setPermissoesDefault($id_pasta) {
 
-        $permissoes = $this->getPermissoes($id_pasta);
-
         $retorno['erro'] = 0;
 
-        if ($permissoes) {
+        try {
+            $permissoes = $this->getPermissoes($id_pasta);
 
-            $this->db->where('ID_PASTA', $id_pasta);
-            if (!$this->db->delete('permissoes')) {
-                $retorno['erro'] = 1;
+            // Verificar se getPermissoes retornou dados válidos
+            if (!is_array($permissoes) || !isset($permissoes['usuarios'])) {
+                // Se não houver usuários, não é erro - apenas não há usuários para dar permissão
                 return $retorno;
             }
 
+            // Verificar se há usuários para dar permissão
+            if (empty($permissoes['usuarios']) || !is_array($permissoes['usuarios'])) {
+                return $retorno;
+            }
+
+            // Limpar permissões existentes (se houver)
+            $this->db->where('ID_PASTA', $id_pasta);
+            $this->db->delete('permissoes');
+
+            // Adicionar permissões para todos os usuários do tipo 2
             foreach ($permissoes['usuarios'] as $usuario) {
+                if (!isset($usuario->ID)) {
+                    continue; // Pular se não tiver ID
+                }
 
                 $data = array(
                     'ID_PASTA' => $id_pasta,
                     'ID_USUARIO' => $usuario->ID
                 );
 
-
-
                 if (!$this->db->insert('permissoes', $data)) {
                     $retorno['erro'] = 1;
-                    return $retorno;
+                    log_message('error', 'Erro ao inserir permissão para usuário ID: ' . $usuario->ID . ' na pasta ID: ' . $id_pasta);
+                    // Continuar tentando inserir os outros, não retornar erro imediatamente
                 }
             }
+        } catch (Exception $e) {
+            $retorno['erro'] = 1;
+            log_message('error', 'Exceção em setPermissoesDefault: ' . $e->getMessage());
         }
 
         return $retorno;
